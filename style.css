@@ -1,0 +1,36 @@
+body{
+    background-color: rgb(183, 140, 98);
+}
+h1,h2,p{
+    font-style:italic ;
+    font-family: cursive;
+    color: rgb(58, 71, 70);
+}
+.copy{
+    font-family: 'Times New Roman', Times, serif;
+}
+legend{
+    font-size: larger;
+    font-style: oblique;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(58, 71, 70);
+}
+fieldset{
+    background-color: rgb(162, 113, 64);
+    
+}
+div,label{
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(58, 71, 70);
+}
+input,select,textarea{
+    background-color: #eceae8;
+    border: 1px solid #b1aeae;
+    padding: 6px;
+    border-radius: 5px;
+}
+input:focus,select:focus,textarea:focus{
+    background-color: #d6e9ff;
+    outline: none;
+    
+}
